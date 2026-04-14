@@ -1,0 +1,1 @@
+# Arbitrage Engine v0.1 — Real-time cross-border M&A pricing discrepancy detector built on a proprietary multi-threaded Python pipeline with adaptive Bayesian signal filtering and automated LATAM forex hedging. Deployed in under 24 hours.
